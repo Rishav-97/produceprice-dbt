@@ -90,4 +90,4 @@ Note: Insights are based on sample data used for this portfolio project.
 ## Author
 
 Rishav Kumar - Data Analyst
-GitHub: https://github.com/Rishav-97/produceprice-dbt
+
