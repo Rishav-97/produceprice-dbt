@@ -1,0 +1,1 @@
+select transaction_date, country, produce_name, wholesale_price, currency, case when currency = 'GBP' then wholesale_price * 1.27 else wholesale_price end as wholesale_price_usd from raw_market_prices

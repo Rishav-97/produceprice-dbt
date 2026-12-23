@@ -1,0 +1,1 @@
+select weather_date, growing_region, rainfall_mm, temperature_celsius from raw_weather

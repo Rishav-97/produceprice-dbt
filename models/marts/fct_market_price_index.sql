@@ -1,0 +1,1 @@
+select produce_name, country, round(avg(wholesale_price_usd), 2) as avg_price_usd, count(*) as total_records from stg_market_prices group by produce_name, country

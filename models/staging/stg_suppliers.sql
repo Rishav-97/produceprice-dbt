@@ -1,0 +1,1 @@
+select supplier_id, supplier_name, growing_region, produce_name, contracted_quantity_kg, delivered_quantity_kg, round(delivered_quantity_kg * 100.0 / contracted_quantity_kg, 2) as fulfilment_rate_pct from raw_suppliers
