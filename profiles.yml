@@ -1,0 +1,7 @@
+produceprice:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: /content/produceprice-dbt/produceprice.duckdb
+      threads: 4
